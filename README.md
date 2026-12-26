@@ -2,6 +2,83 @@
 独自AIアーキテクチャの研究紹介・技術評価募集
 # TOUKA Gravity Loop v10
 
+Circulatory Gravity-Space Computational Architecture
+
+## Research Overview
+
+TOUKA is an independent experimental AI architecture developed to explore alternative approaches to information processing, reasoning, and memory beyond conventional Transformers.
+
+Version 10 implements computational pathways without relying on QKV attention, gradient descent, or candidate scoring.
+
+## Key Features
+
+- Spiral convergence and divergence within virtual gravitational space
+- Independent state spaces for self, interlocutor, and conversation
+- Hysteresis-based path dependency
+- Flexible refocusing along the contextual timeline
+- Forward and reverse computation
+- Recursive exploration and return
+- Separation of observation, prediction, and experience
+- Boundary-based computational path selection
+- Preservation of uncertainty, pending states, and unknowns
+- Reduced computational overhead through shared operations
+- Reasoning path recording, suspension, resumption, and independent branching
+
+## Mathematical Foundations
+
+- Non-commutative rotation group SO(3)
+- Path signatures
+- Nonlinear dynamical systems
+- Hysteresis
+- Hopf bifurcation
+- Moving reference frames and transport theorem
+- Rotational inertia
+- Boundary and set operations
+- Closed-loop reconstruction
+
+## v10 CPU Benchmark Results
+
+Measured on an AMD EPYC processor using CPU-only execution with a single computational library thread, on a limited synthetic-word task.
+
+| Benchmark | Result |
+|---|---:|
+| Initial integrated processing | 3.482 s |
+| Peak memory usage | 36.90 MiB |
+| Re-execution of previously completed input | 0.241 s |
+| Processing 17 branch groups after additional input | 0.249 s |
+| Speedup through shared return-difference computation | 32.7x |
+| Speedup through sparse coordinate transformation | 4.4x |
+
+The reported speedups apply to their respective computational operations, rather than overall system performance.
+
+## Current Development Status
+
+Computational processing, reasoning, persistence, resumption, path tracking, and independent branching have been implemented using synthetic words.
+
+Full natural language integration, large-scale model performance, GPU optimization, and power consumption remain subjects of future research.
+
+## Invitation for Technical Evaluation
+
+Technical feedback from researchers and developers in artificial intelligence, machine learning, mathematics, information engineering, and computer architecture is welcome.
+
+We are particularly interested in:
+
+- Comparisons with existing research and architectures
+- Originality of the computational structure
+- Potential reductions in computational resource requirements
+- Challenges associated with scaling
+- Potential applications beyond language processing
+
+The core source code is currently private.
+
+This project is being developed as an independent collaborative research effort between a human and AI.
+
+---
+
+# 日本語版 / Japanese Version
+
+# TOUKA Gravity Loop v10
+
 灯火循環型・重力空間演算アーキテクチャ
 
 ## 開発概要
